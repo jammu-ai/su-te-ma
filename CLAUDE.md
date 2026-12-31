@@ -85,7 +85,8 @@ feat: add thermal export button (v4.1.0)
 - The hub launcher fetches the raw file from: `https://raw.githubusercontent.com/jammu-ai/sru-vessel-thermal/master/piping-configurator.html`
 - **Published at `https://xyma-tools.pages.dev/su-te-ma/`**: the XYMA Tools hub (repo `jammu-ai/xyma-tools`) has a "Surface Temperature Mapping" card. Its `su-te-ma/index.html` is a copy of `Surface temperature mapping configurator.html` plus a "← All tools" link. The card's version badge is read from the `<title>` of the raw `piping-configurator.html` on master.
   - A push to `master` reaches the hosted page and the badge with **no redeploy**. Keep the `<title>` format `… vX.Y.Z` so the badge keeps working.
-  - Only when the **launcher file itself** changes: re-copy it to `xyma-tools/su-te-ma/index.html` (keep the "← All tools" link) and redeploy the hub (see that repo's README).
+  - Only when the **launcher file itself** changes: the hub's copy must be updated too.
+  - **Hub changes:** follow `AGENTS.md` in `jammu-ai/xyma-tools` (fetch it first). Never deploy the hub from this repo.
 
 ---
 
