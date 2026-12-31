@@ -179,7 +179,7 @@ graph LR
 
 ## A10. Hosting and launch
 
-- **Chain.** https://xyma-tools.pages.dev/su-te-ma/ (hub repo `jammu-ai/xyma-tools`) → launcher `Surface temperature mapping configurator.html` → `https://raw.githubusercontent.com/jammu-ai/sru-vessel-thermal/master/piping-configurator.html`.
+- **Chain.** https://xyma-tools.pages.dev/su-te-ma/ (hub repo `jammu-ai/xyma-tools`) → launcher `Surface temperature mapping configurator.html` → `https://raw.githubusercontent.com/jammu-ai/su-te-ma/master/piping-configurator.html`.
 - **The launcher** mounts the app in a `srcdoc` iframe (same origin, so the File System Access dialogs work). It caches the last good copy (`stm_*` localStorage keys) for offline use and reads `PIPING_VERSION` for its badge.
 - **The hub card's version badge** reads the `<title>` (first 4 KB, `Range` request). A push to `master` therefore reaches the hub with no redeploy.
 - **Opening `piping-configurator.html` directly** in Chrome or Edge also works. It is the most reliable way to Save / auto-save to a local file.

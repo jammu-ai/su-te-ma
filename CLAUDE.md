@@ -78,11 +78,12 @@ feat: add thermal export button (v4.1.0)
 
 ## GitHub
 
-- Repo: `jammu-ai/sru-vessel-thermal` (public)
+- Repo: `jammu-ai/su-te-ma` (public). Until December 2026 it was `sru-vessel-thermal`; GitHub forwards the old name, and launchers already
+  downloaded still use it, so **never create a new repo called `sru-vessel-thermal`**.
 - Branch: `master`
 - After every change: `git add`, `git commit` (with version reference), `git push`
 - **The product is the Surface Temperature Mapping Configurator** (`piping-configurator.html`, v4.x). It covers piping, and vessels through dish ends; vessel-app files import into it. The vessel app (`vessel-multi-zone V3.html`, v3.x) is legacy: kept for old links, not on the hub, and changed only for fixes.
-- The hub launcher fetches the raw file from: `https://raw.githubusercontent.com/jammu-ai/sru-vessel-thermal/master/piping-configurator.html`
+- The hub launcher fetches the raw file from: `https://raw.githubusercontent.com/jammu-ai/su-te-ma/master/piping-configurator.html`
 - **Published at `https://xyma-tools.pages.dev/su-te-ma/`**: the XYMA Tools hub (repo `jammu-ai/xyma-tools`) has a "Surface Temperature Mapping" card. Its `su-te-ma/index.html` is a copy of `Surface temperature mapping configurator.html` plus a "← All tools" link. The card's version badge is read from the `<title>` of the raw `piping-configurator.html` on master.
   - A push to `master` reaches the hosted page and the badge with **no redeploy**. Keep the `<title>` format `… vX.Y.Z` so the badge keeps working.
   - Only when the **launcher file itself** changes: the hub's copy must be updated too.
@@ -96,3 +97,17 @@ feat: add thermal export button (v4.1.0)
 - [ ] New entry added at top of `CHANGELOG.md`
 - [ ] Commit message references the new version
 - [ ] `git push` completed
+
+---
+
+## Mac setup
+
+There is no build step. Serve the folder and open the page (the apps load their libraries from CDNs, so internet access is needed):
+
+```bash
+python3 -m http.server 8080
+open -a "Google Chrome" "http://localhost:8080/piping-configurator.html"
+```
+
+- Use Chrome or Edge. Safari lacks the file access that Save and Auto-save use, so it only downloads copies.
+- **This repo is public.** Keep client configurations, drawings and screenshots outside this folder.
